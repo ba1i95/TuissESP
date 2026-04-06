@@ -1,0 +1,26 @@
+{
+  "name": "TuissESP",
+  "version": "0.5.0",
+  "description": "Arduino and PlatformIO library for Tuiss SmartView BLE blinds using NimBLE.",
+  "keywords": [
+    "tuiss",
+    "blinds",
+    "ble",
+    "nimble",
+    "esp32",
+    "arduino"
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "headers": [
+    "TuissESP.h"
+  ],
+  "dependencies": [
+    {
+      "owner": "h2zero",
+      "name": "NimBLE-Arduino",
+      "version": "^2.3.7"
+    }
+  ]
+}

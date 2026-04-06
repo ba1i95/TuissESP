@@ -1,0 +1,32 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code
+.vscode/
+
+# Build outputs and binaries
+build/
+dist/
+out/
+*.bin
+*.elf
+*.hex
+*.map
+*.obj
+*.o
+
+# Temporary archives
+*.zip
+
+# Python cache/tooling noise
+__pycache__/
+*.py[cod]
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
